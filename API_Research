@@ -1,0 +1,37 @@
+API: allows to programs to interact without needing to see each other's source code
+
+REST (Representational State Transfer): 
+
+When talking to a service, the packet sent is:
+- The URL: address of service
+- The Method: "What do you want to do?"
+  - GET: Give me data
+  - POST: Create/Send Something (starting the car) 
+  - PUT/PATCH: Update Something
+  - DELETE: Remove something
+- Headers: API key (password for the service) resides here
+- The Body: If you're sending data, this is the actual content being sent
+
+The Language of APIs: JSON (JavaScript Object Notation)
+
+Example of an API response from the Weather Company
+
+{
+  "location": "Auburn, AL",
+  "temperature": 42,
+  "unit": "Farenheit",
+  "conditions": "Partly Cloudy"
+  "wind_speed": 12
+}
+
+Python Script can parse instantly and say 
+
+if data['temperature'] < 40: start_car()
+
+Integration is like gluing specialized services together to create a new product
+
+Steps for project
+1. Get a key (Go to free service and get an API key)
+2. The code
+
+
